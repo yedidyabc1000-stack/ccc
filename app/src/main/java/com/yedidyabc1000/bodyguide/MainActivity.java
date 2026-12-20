@@ -574,6 +574,32 @@ public class MainActivity extends Activity {
                 } else {
                     fill(c,gold); c.drawOval(-29,-28,29,28,p); fill(c,blue); c.drawRoundRect(-8,12,8,58,6,6,p);
                 }
+            } else if ("spinal".equals(type) || "nerves".equals(type)) {
+                line(c, dark, 7);
+                if ("spinal".equals(type)) {
+                    c.drawLine(0,-75,0,75,p);
+                    line(c, blue, 3);
+                    for (int y=-58; y<=58; y+=20) {
+                        c.drawLine(0,y,-39,y-12,p);
+                        c.drawLine(0,y,39,y-12,p);
+                    }
+                } else {
+                    c.drawLine(0,0,0,-62,p);
+                    c.drawLine(0,-20,-48,-62,p);
+                    c.drawLine(0,-2,49,-48,p);
+                    c.drawLine(0,18,-58,55,p);
+                    c.drawLine(0,28,58,61,p);
+                    c.drawLine(-48,-62,-65,-72,p);
+                    c.drawLine(49,-48,67,-65,p);
+                    c.drawLine(-58,55,-72,70,p);
+                }
+                fill(c, gold); c.drawCircle(0,-70,7,p); c.drawCircle(0,0,8,p);
+            } else if ("liver".equals(type)) {
+                fill(c, Color.rgb(151, 83, 64));
+                path.moveTo(-76,-7); path.cubicTo(-58,-54,7,-61,72,-36);
+                path.cubicTo(87,-29,69,31,42,42); path.cubicTo(6,55,-54,38,-76,-7);
+                path.close(); c.drawPath(path,p);
+                fill(c, coral); c.drawRoundRect(-3,4,10,34,5,5,p);
             } else if ("skin".equals(type) || "hair".equals(type) || "nail".equals(type)) {
                 fill(c,pale); c.drawRoundRect(-80,-38,80,48,15,15,p);
                 fill(c,coral); c.drawRect(-80,-38,80,-13,p);
