@@ -36,3 +36,16 @@
 - [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 חלק מהתמונות הן צילומי מודלים לימודיים או תצלומי דגימות/מיקרוסקופ; סוג התמונה מתואר באפליקציה כדי שלא תוצג תמונת מודל כאיבר מצולם.
+
+
+## תמונות חיצוניות – גרסה 1.2
+
+| אזור | קובץ | יוצר | רישיון |
+|---|---|---|---|
+| פנים וראש (תצלום פנים) | [Human faces.jpg](https://commons.wikimedia.org/wiki/File:Human_faces.jpg) | Autisticeditor 20 | CC BY-SA 4.0 |
+| כפות ידיים | [Human-Hands-Back-Front.jpg](https://commons.wikimedia.org/wiki/File:Human-Hands-Back-Front.jpg) | Evan-Amos | CC BY-SA 3.0 |
+| זרוע וכתף | [Arm.jpg](https://commons.wikimedia.org/wiki/File:Arm.jpg) | Batavier2.0 | CC0 1.0 |
+| גב וכתפיים | [A man, viewed from the back, who is holding his arms out in Wellcome V0029433.jpg](https://commons.wikimedia.org/wiki/File:A_man,_viewed_from_the_back,_who_is_holding_his_arms_out_in_Wellcome_V0029433.jpg) | Wellcome Collection | CC BY 4.0 |
+| כפות רגליים (עם מכנסיים) | [Human feet and black trousers.jpg](https://commons.wikimedia.org/wiki/File:Human_feet_and_black_trousers.jpg) | Mn1203 | CC0 1.0 |
+
+בגרסה 1.2 התמונות של דגימות אנטומיות, דיסקציות, רקמות ואיברים פנימיים הוסרו ממסכי האיברים. התמונות החדשות הן תצלומים חיצוניים בלבד. כאשר אין תצלום חיצוני מתאים לחלק מסוים, האפליקציה מציגה את ההסבר ללא תמונה.
