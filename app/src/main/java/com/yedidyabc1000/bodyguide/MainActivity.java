@@ -270,99 +270,31 @@ public class MainActivity extends Activity {
     }
 
     private PhotoInfo photoFor(String art) {
-        if ("brain".equals(art))
-            return new PhotoInfo("Human Brain.jpg", "Suseno", "נחלת הכלל (Public Domain)",
-                    "https://commons.wikimedia.org/wiki/File:Human_Brain.jpg",
-                    "תצלום דגימה אנטומית של מוח אנושי.");
-        if ("spinal".equals(art) || "nerves".equals(art))
-            return new PhotoInfo("Human brain and spinal cord.jpg", "Z22", "CC BY-SA 4.0",
-                    "https://commons.wikimedia.org/wiki/File:Human_brain_and_spinal_cord.jpg",
-                    "תצלום דגימה אנטומית של המוח וחוט השדרה.");
-        if ("heart".equals(art))
-            return new PhotoInfo("Heart dissection.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Heart_dissection.jpg",
-                    "תצלום של לב בדיסקציה אנטומית.");
-        if ("vessels".equals(art))
-            return new PhotoInfo("Circle of Willis 5.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Circle_of_Willis_5.jpg",
-                    "תצלום הכנה אנטומית של מעגל העורקים בבסיס המוח, כדוגמה לרשת כלי דם.");
-        if ("blood".equals(art))
-            return new PhotoInfo("Human Blood Smear.png", "DocImages", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Human_Blood_Smear.png",
-                    "תצלום מיקרוסקופי של משטח דם.");
-        if ("lungs".equals(art))
-            return new PhotoInfo("Human left lung.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Human_left_lung.jpg",
-                    "תצלום של דגימת ריאה אנושית.");
-        if ("trachea".equals(art))
-            return new PhotoInfo("Trachea.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Trachea.jpg",
-                    "תצלום דגימה אנטומית של קנה הנשימה.");
-        if ("nose".equals(art))
-            return new PhotoInfo("Nose of a male Human.jpg", "Zeta Puppis (Naos)", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Nose_of_a_male_Human.jpg",
-                    "תצלום חיצוני של האף; אינו מציג את חלל האף מבפנים.");
-        if ("mouth".equals(art))
-            return new PhotoInfo("Detailed view of the inside of the human mouth.jpg", "JonaLane", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Detailed_view_of_the_inside_of_the_human_mouth.jpg",
-                    "תצלום של חלל הפה.");
-        if ("esophagus".equals(art))
-            return new PhotoInfo("Esophagus 1.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Esophagus_1.jpg",
-                    "תצלום הכנה אנטומית של הוושט.");
-        if ("stomach".equals(art))
-            return new PhotoInfo("Stomach dissection highlighting pyloric antrum.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Stomach_dissection_highlighting_pyloric_antrum.jpg",
-                    "תצלום דגימה אנטומית של הקיבה.");
-        if ("smallintestine".equals(art))
-            return new PhotoInfo("Small intestine.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Small_intestine.jpg",
-                    "תצלום הכנה אנטומית של המעי הדק.");
-        if ("largeintestine".equals(art))
-            return new PhotoInfo("Transverse colon.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Transverse_colon.jpg",
-                    "תצלום הכנה אנטומית של המעי הגס הרוחבי.");
-        if ("liver".equals(art))
-            return new PhotoInfo("Liver&milt samples.jpg", "Miroslav.vajdic", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Liver%26milt_samples.jpg",
-                    "תצלום דגימות אנטומיות של הכבד והטחול.");
-        if ("pancreas".equals(art))
-            return new PhotoInfo("Pancreas 1.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Pancreas_1.jpg",
-                    "תצלום דגימה אנטומית של הלבלב.");
-        if ("kidneys".equals(art))
-            return new PhotoInfo("Kidneys.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Kidneys.jpg",
-                    "תצלום דגימות אנטומיות של כליות.");
-        if ("bladder".equals(art))
-            return new PhotoInfo("Bladder.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Bladder.jpg",
-                    "תצלום הכנה אנטומית של שלפוחית השתן.");
-        if ("skull".equals(art) || "spine".equals(art) || "ribs".equals(art) ||
-                "bone".equals(art) || "joint".equals(art))
-            return new PhotoInfo("Human skeleton (Rockefeller Museum).jpg", "Davidbena", "CC BY-SA 4.0",
-                    "https://commons.wikimedia.org/wiki/File:Human_skeleton_(Rockefeller_Museum).jpg",
-                    "תצלום של שלד לימודי במוזיאון; זהו שלד מוצג ולא צילום של איבר מבודד.");
-        if ("muscle".equals(art) || "smooth".equals(art))
-            return new PhotoInfo("Human muscles.jpg", "Tiia Monto", "CC BY-SA 4.0",
-                    "https://commons.wikimedia.org/wiki/File:Human_muscles.jpg",
-                    "תצלום של מודל אנטומי תלת־ממדי של השרירים, ולא דגימת רקמת שריר.");
-        if ("skin".equals(art) || "hair".equals(art) || "nail".equals(art))
-            return new PhotoInfo("The Human Skin Model.jpg", "Edeh Sophia", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:The_Human_Skin_Model.jpg",
-                    "תצלום של מודל לימודי של שכבות העור.");
-        if ("pituitary".equals(art))
-            return new PhotoInfo("Hypophyseal gland.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Hypophyseal_gland.jpg",
-                    "תצלום הכנה אנטומית המציג את בסיס המוח ואת תחתית בלוטת יותרת המוח.");
-        if ("thyroid".equals(art))
-            return new PhotoInfo("Thyroid gland.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Thyroid_gland.jpg",
-                    "תצלום דגימה אנטומית של בלוטת התריס.");
-        if ("adrenal".equals(art))
-            return new PhotoInfo("Adrenal glands.jpg", "Mikael Häggström", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Adrenal_glands.jpg",
-                    "תצלום דגימות של בלוטות יותרת הכליה.");
+        // Use only ordinary external photographs in the introductory body section.
+        // Internal-organ specimens and dissection photographs are deliberately omitted.
+        if ("head".equals(art) || "face".equals(art) || "eyes".equals(art) ||
+                "ears".equals(art) || "nose".equals(art))
+            return new PhotoInfo("Human faces.jpg", "Autisticeditor 20", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_faces.jpg",
+                    "תצלום חיצוני של פנים אנושיות; אינו מציג מבנים פנימיים.");
+        if ("hand".equals(art) || "fingers".equals(art))
+            return new PhotoInfo("Human-Hands-Back-Front.jpg", "Evan-Amos", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Human-Hands-Back-Front.jpg",
+                    "תצלום חיצוני של כף יד משני צדדיה.");
+        if ("arm".equals(art) || "shoulder".equals(art))
+            return new PhotoInfo("Arm.jpg", "Batavier2.0", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Arm.jpg",
+                    "תצלום חיצוני של זרוע אנושית.");
+        if ("foot".equals(art) || "leg".equals(art))
+            return new PhotoInfo("Human feet and black trousers.jpg", "Mn1203", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_feet_and_black_trousers.jpg",
+                    "תצלום חיצוני של כפות רגליים עם מכנסיים; ללא הצגת מבנים פנימיים.");
+        if ("back".equals(art))
+            return new PhotoInfo("A man, viewed from the back, who is holding his arms out in Wellcome V0029433.jpg",
+                    "Wellcome Collection", "CC BY 4.0",
+                    "https://commons.wikimedia.org/wiki/File:A_man,_viewed_from_the_back,_who_is_holding_his_arms_out_in_Wellcome_V0029433.jpg",
+                    "תצלום היסטורי חיצוני של הגב והכתפיים.");
+        // No image is shown when a suitable, non-graphic external photograph is not available.
         return null;
     }
 
@@ -599,6 +531,60 @@ public class MainActivity extends Activity {
     }
 
     private void buildData() {
+        addSystem("היכרות עם חלקי הגוף החיצוניים",
+                "בחלק זה נכיר את חלקי הגוף שאפשר לראות מבחוץ, את המבנה שלהם ואת התפקידים שלהם. התמונות הן תצלומים חיצוניים רגילים, ולא תמונות של איברים פנימיים או של דגימות רפואיות.",
+                organ("הראש", "הראש כולל את הגולגולת, הפנים והמוח המוגן בתוכה. הוא נושא את איברי החישה ומאפשר פעולות כמו ראייה, שמיעה, דיבור ולעיסה.",
+                        "הראש מחובר לצוואר, שמאפשר לו לנוע ולהסתובב. עצמות הגולגולת מגינות על המוח, ועצמות הפנים תומכות במבני הפנים.",
+                        "הראש מכיל כמה מאיברי החישה החשובים ביותר.", "head"),
+                organ("הפנים", "הפנים הן החלק הקדמי של הראש. הן כוללות את המצח, העיניים, האף, הלחיים, הפה והסנטר.",
+                        "שרירי הפנים מאפשרים הבעות שונות, והעור והעצבים שבו קולטים מגע, חום וקור.",
+                        "תנועות קטנות של שרירי הפנים יוצרות הבעות רבות.", "face"),
+                organ("העיניים", "העיניים קולטות אור ומאפשרות לראות צורות, צבעים, תנועה ומרחק.",
+                        "האור עובר דרך חלקים שקופים בעין ומגיע לרשתית, שבה תאים רגישים לאור ממירים אותו לאותות עצביים.",
+                        "העפעפיים והריסים מסייעים להגן על העיניים.", "eyes"),
+                organ("האוזניים", "האוזניים מאפשרות שמיעה ומשתתפות בשמירה על שיווי המשקל.",
+                        "האוזן החיצונית קולטת גלי קול ומכוונת אותם פנימה. חלקים פנימיים יותר מעבירים את התנודות לאותות עצביים.",
+                        "האוזן החיצונית מסייעת גם בזיהוי כיוון הצליל.", "ears"),
+                organ("האף החיצוני", "האף הוא חלק בולט במרכז הפנים, והוא מכוון את האוויר אל חלל האף.",
+                        "צורת האף והנחיריים מאפשרת מעבר אוויר. בתוך האף האוויר עובר סינון, חימום והרטבה.",
+                        "צורת האף החיצונית משתנה מאדם לאדם.", "nose"),
+                organ("הפה והשפתיים", "הפה והשפתיים משתתפים בדיבור, באכילה ובהבעות פנים.",
+                        "השפתיים מסייעות ביצירת צלילים ובשמירת המזון בתוך הפה. הלשון והשיניים משתתפות בדיבור ובעיבוד המזון.",
+                        "השפתיים רגישות במיוחד למגע.", "mouth"),
+                organ("הצוואר", "הצוואר מחבר בין הראש לגוף ומאפשר לראש לנוע.",
+                        "בצוואר עוברים מבנים חשובים המחברים בין הראש לשאר הגוף, ובהם דרכי אוויר, צינור העיכול, כלי דם ועצבים.",
+                        "שרירי הצוואר מסייעים להחזיק את הראש ולסובב אותו.", "neck"),
+                organ("הכתפיים", "הכתפיים מחברות את הידיים לגו ומאפשרות טווח תנועה רחב של הזרועות.",
+                        "מפרק הכתף, עצם הבריח, עצם השכם והשרירים שסביבם פועלים יחד בהרמה, בסיבוב ובהנעת היד.",
+                        "מפרק הכתף הוא בעל טווח תנועה רחב במיוחד.", "shoulder"),
+                organ("בית החזה", "בית החזה הוא אזור הגוף שבין הצוואר לבטן. הוא מעניק תמיכה ומגן על הלב והריאות.",
+                        "הצלעות, עצם החזה ועמוד השדרה יוצרים מסגרת שמגינה על האיברים שבתוכה ומשתתפת בתנועות הנשימה.",
+                        "בית החזה מתרחב ומתכווץ מעט בכל נשימה.", "chest"),
+                organ("הגב", "הגב הוא החלק האחורי של הגו. הוא תומך ביציבה ומאפשר תנועות של הגוף.",
+                        "עמוד השדרה, השרירים והרצועות שבגב מסייעים לשמור על יציבות, להתכופף ולהסתובב.",
+                        "שרירי הגב פועלים יחד עם שרירי הבטן לשמירה על יציבה.", "back"),
+                organ("הזרועות והאמות", "הזרוע והאמה הן חלקי היד שבין הכתף לכף היד, והן מאפשרות להגיע, להרים ולשאת חפצים.",
+                        "עצמות הזרוע והאמה מחוברות במפרק המרפק. שרירים וגידים מניעים את היד ומאפשרים כיפוף ויישור.",
+                        "המרפק מחבר בין הזרוע לאמה.", "arm"),
+                organ("כפות הידיים", "כפות הידיים מאפשרות אחיזה, מגע וביצוע פעולות עדינות.",
+                        "עצמות קטנות, מפרקים, שרירים וגידים מאפשרים לכף היד לשנות צורה ולהפעיל כוח מדויק.",
+                        "בכף היד יש ריכוז גדול של קולטני מגע.", "hand"),
+                organ("האצבעות", "האצבעות מאפשרות אחיזה מדויקת, מישוש והפעלת חפצים.",
+                        "בכל אצבע יש עצמות קטנות ומפרקים. האגודל יכול לנוע מול שאר האצבעות וכך לסייע באחיזה.",
+                        "הציפורניים מגינות על קצות האצבעות ומסייעות בפעולות עדינות.", "fingers"),
+                organ("הבטן החיצונית", "הבטן היא האזור הקדמי של הגו שמתחת לבית החזה. שרירי הבטן תומכים בגו ומשתתפים בתנועה וביציבה.",
+                        "שרירי הבטן פועלים יחד עם שרירי הגב, מסייעים בכיפוף הגוף ותומכים בדופן הבטן.",
+                        "שרירי הבטן משתתפים גם בפעולות כמו שיעול וצחוק.", "abdomen"),
+                organ("האגן והירכיים", "האגן מחבר בין הגו לרגליים, והירכיים נושאות חלק גדול ממשקל הגוף ומסייעות בהליכה.",
+                        "עצמות האגן יוצרות טבעת יציבה, ומפרקי הירך מחברים אותן לעצמות הירך ומאפשרים תנועה.",
+                        "מפרקי הירך נושאים עומס רב בזמן עמידה והליכה.", "hip"),
+                organ("הרגליים והשוקיים", "הרגליים מאפשרות עמידה, הליכה, ריצה וקפיצה.",
+                        "שרירי הירך והשוק מניעים את העצמות דרך הגידים, והמפרקים מאפשרים כיפוף ויישור.",
+                        "שרירי השוק מסייעים לדחוף את הגוף קדימה בזמן הליכה.", "leg"),
+                organ("כפות הרגליים", "כפות הרגליים תומכות במשקל הגוף ומסייעות בשיווי משקל ובהליכה.",
+                        "עצמות כף הרגל יוצרות קשתות שמחלקות את העומס. השרירים והרצועות מסייעים לייצב את כף הרגל.",
+                        "קשת כף הרגל מסייעת בבלימת זעזועים.", "foot"));
+
         addSystem("מערכת העצבים",
                 "מערכת העצבים קולטת מידע מהסביבה ומהגוף, מעבדת אותו ומסייעת לגוף להגיב ולפעול בתיאום.",
                 organ("המוח", "המוח הוא מרכז הבקרה והעיבוד של הגוף. הוא קשור לחשיבה, לזיכרון, לחושים, לתנועה ולוויסות פעולות רבות.",
