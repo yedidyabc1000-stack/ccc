@@ -6,7 +6,7 @@
 |---|---|---|---|
 | מוח | [Human Brain.jpg](https://commons.wikimedia.org/wiki/File:Human_Brain.jpg) | Suseno | נחלת הכלל (Public Domain) |
 | מוח וחוט השדרה | [Human brain and spinal cord.jpg](https://commons.wikimedia.org/wiki/File:Human_brain_and_spinal_cord.jpg) | Z22 | CC BY-SA 4.0 |
-| לב | [Heart dissection.jpg](https://commons.wikimedia.org/wiki/File:Heart_dissection.jpg) | Anatomist90 | CC BY-SA 3.0 |
+| לב | [Heart dissection.jpg](https://commons.wikimedia.org/wiki/File:Heart_dissection.jpg) | Anatomist90 | CC BY-SA 3.0 |\n| כלי דם | [Circle of Willis 5.jpg](https://commons.wikimedia.org/wiki/File:Circle_of_Willis_5.jpg) | Anatomist90 | CC BY-SA 3.0 |
 | דם | [Human Blood Smear.png](https://commons.wikimedia.org/wiki/File:Human_Blood_Smear.png) | DocImages | CC0 1.0 |
 | ריאה | [Human left lung.jpg](https://commons.wikimedia.org/wiki/File:Human_left_lung.jpg) | Anatomist90 | CC BY-SA 3.0 |
 | קנה הנשימה | [Trachea.jpg](https://commons.wikimedia.org/wiki/File:Trachea.jpg) | Anatomist90 | CC BY-SA 3.0 |
@@ -22,7 +22,7 @@
 | שלד | [Human skeleton (Rockefeller Museum).jpg](https://commons.wikimedia.org/wiki/File:Human_skeleton_(Rockefeller_Museum).jpg) | Davidbena | CC BY-SA 4.0 |
 | שרירים | [Human muscles.jpg](https://commons.wikimedia.org/wiki/File:Human_muscles.jpg) | Tiia Monto | CC BY-SA 4.0 |
 | עור | [The Human Skin Model.jpg](https://commons.wikimedia.org/wiki/File:The_Human_Skin_Model.jpg) | Edeh Sophia | CC0 1.0 |
-| בלוטת התריס | [Thyroid gland.jpg](https://commons.wikimedia.org/wiki/File:Thyroid_gland.jpg) | Anatomist90 | CC BY-SA 3.0 |
+| יותרת המוח | [Hypophyseal gland.jpg](https://commons.wikimedia.org/wiki/File:Hypophyseal_gland.jpg) | Anatomist90 | CC BY-SA 3.0 |\n| בלוטת התריס | [Thyroid gland.jpg](https://commons.wikimedia.org/wiki/File:Thyroid_gland.jpg) | Anatomist90 | CC BY-SA 3.0 |
 | יותרת הכליה | [Adrenal glands.jpg](https://commons.wikimedia.org/wiki/File:Adrenal_glands.jpg) | Mikael Häggström | CC0 1.0 |
 
 ## תנאי שימוש
