@@ -286,10 +286,10 @@ public class MainActivity extends Activity {
             return new PhotoInfo("Human Blood Smear.png", "DocImages", "CC0 1.0",
                     "https://commons.wikimedia.org/wiki/File:Human_Blood_Smear.png",
                     "תצלום מיקרוסקופי של משטח דם.");
-        if ("lungs".equals(art) || "diaphragm".equals(art))
+        if ("lungs".equals(art))
             return new PhotoInfo("Human left lung.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Human_left_lung.jpg",
-                    "תצלום של דגימת ריאה אנושית; בתצוגת הסרעפת זהו צילום להמחשת אזור הנשימה ולא צילום מבודד של הסרעפת.");
+                    "תצלום של דגימת ריאה אנושית.");
         if ("trachea".equals(art))
             return new PhotoInfo("Trachea.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Trachea.jpg",
@@ -303,17 +303,21 @@ public class MainActivity extends Activity {
                     "https://commons.wikimedia.org/wiki/File:Detailed_view_of_the_inside_of_the_human_mouth.jpg",
                     "תצלום של חלל הפה.");
         if ("esophagus".equals(art))
-            return new PhotoInfo("Stomach.jpg", "Anatomist90", "CC BY-SA 3.0",
-                    "https://commons.wikimedia.org/wiki/File:Stomach.jpg",
-                    "תצלום דגימה של אזור הקיבה; אינו תצלום מבודד של הוושט.");
+            return new PhotoInfo("Esophagus 1.jpg", "Anatomist90", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Esophagus_1.jpg",
+                    "תצלום הכנה אנטומית של הוושט.");
         if ("stomach".equals(art))
             return new PhotoInfo("Stomach dissection highlighting pyloric antrum.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Stomach_dissection_highlighting_pyloric_antrum.jpg",
                     "תצלום דגימה אנטומית של הקיבה.");
-        if ("smallintestine".equals(art) || "largeintestine".equals(art))
+        if ("smallintestine".equals(art))
             return new PhotoInfo("Small intestine.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Small_intestine.jpg",
-                    "תצלום דגימה של המעי; משמש להמחשת רקמת המעי ולא לזיהוי כל חלקיו.");
+                    "תצלום הכנה אנטומית של המעי הדק.");
+        if ("largeintestine".equals(art))
+            return new PhotoInfo("Transverse colon.jpg", "Anatomist90", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Transverse_colon.jpg",
+                    "תצלום הכנה אנטומית של המעי הגס הרוחבי.");
         if ("liver".equals(art))
             return new PhotoInfo("Liver&milt samples.jpg", "Miroslav.vajdic", "CC0 1.0",
                     "https://commons.wikimedia.org/wiki/File:Liver%26milt_samples.jpg",
