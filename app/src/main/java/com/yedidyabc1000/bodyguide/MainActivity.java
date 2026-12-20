@@ -282,8 +282,8 @@ public class MainActivity extends Activity {
                     "https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg",
                     "תצלום תקריב חיצוני של העין.");
         if ("ears".equals(art))
-            return new PhotoInfo("Front view of the human ear.jpg", "Jeremyida002", "CC BY-SA 4.0",
-                    "https://commons.wikimedia.org/wiki/File:Front_view_of_the_human_ear.jpg",
+            return new PhotoInfo("Closeup of a human ear.jpg", "אנדר-ויק", "נחלת הכלל",
+                    "https://commons.wikimedia.org/wiki/File:Closeup_of_a_human_ear.jpg",
                     "תצלום חיצוני של האוזן הנראית מבחוץ.");
         if ("nose".equals(art))
             return new PhotoInfo("Nose of a male Human.jpg", "Zeta Puppis (Naos)", "CC0 1.0",
