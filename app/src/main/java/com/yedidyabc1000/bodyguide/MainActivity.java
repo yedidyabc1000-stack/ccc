@@ -463,6 +463,24 @@ public class MainActivity extends Activity {
             p.setStrokeJoin(Paint.Join.ROUND);
         }
 
+        // RectF overloads are available on API 19 (Android 4.4).
+        private void roundRect(Canvas c, float left, float top, float right, float bottom,
+                               float rx, float ry, Paint paint) {
+            r.set(left, top, right, bottom);
+            c.drawRoundRect(r, rx, ry, paint);
+        }
+
+        private void oval(Canvas c, float left, float top, float right, float bottom, Paint paint) {
+            r.set(left, top, right, bottom);
+            c.drawOval(r, paint);
+        }
+
+        private void arc(Canvas c, float left, float top, float right, float bottom,
+                         float start, float sweep, boolean useCenter, Paint paint) {
+            r.set(left, top, right, bottom);
+            c.drawArc(r, start, sweep, useCenter, paint);
+        }
+
         @Override protected void onDraw(Canvas canvas) {
             super.onDraw(canvas);
             float w = getWidth(), h = getHeight();
@@ -491,10 +509,10 @@ public class MainActivity extends Activity {
                 c.drawCircle(-42, -10, 34, p); c.drawCircle(-17, -29, 35, p);
                 c.drawCircle(17, -29, 35, p); c.drawCircle(42, -8, 32, p);
                 c.drawCircle(-28, 16, 28, p); c.drawCircle(25, 16, 29, p);
-                fill(c, coral); c.drawRoundRect(-12, 10, 12, 55, 9, 9, p);
+                fill(c, coral); roundRect(c, -12, 10, 12, 55, 9, 9, p);
                 line(c, red, 3);
-                c.drawArc(-69,-48,-8,35,30,250,false,p);
-                c.drawArc(8,-50,69,35,-70,250,false,p);
+                arc(c, -69,-48,-8,35,30,250,false,p);
+                arc(c, 8,-50,69,35,-70,250,false,p);
                 c.drawLine(0,-47,0,18,p);
             } else if ("heart".equals(type)) {
                 path.moveTo(0, 48); path.cubicTo(-18, 27, -63, -5, -52, -38);
@@ -504,56 +522,56 @@ public class MainActivity extends Activity {
                 fill(c, red); c.drawPath(path,p);
                 line(c, Color.rgb(255,235,225), 4);
                 c.drawLine(-4,-15,12,0,p); c.drawLine(12,0,1,14,p);
-                fill(c, blue); c.drawRoundRect(-9,-76,8,-43,5,5,p);
-                fill(c, coral); c.drawRoundRect(23,-74,39,-40,5,5,p);
+                fill(c, blue); roundRect(c, -9,-76,8,-43,5,5,p);
+                fill(c, coral); roundRect(c, 23,-74,39,-40,5,5,p);
             } else if ("lungs".equals(type) || "nose".equals(type) || "trachea".equals(type) || "esophagus".equals(type)) {
-                fill(c, blue); c.drawRoundRect(-9,-75,9,5,7,7,p);
+                fill(c, blue); roundRect(c, -9,-75,9,5,7,7,p);
                 line(c, dark, 3); for(int y=-58;y<0;y+=12)c.drawLine(-8,y,8,y,p);
                 fill(c, pink);
                 Path left=new Path(); left.moveTo(-8,-3); left.cubicTo(-72,-33,-79,65,-39,69); left.cubicTo(-13,69,-12,26,-8,-3); left.close();
                 Path right=new Path(); right.moveTo(8,-3); right.cubicTo(72,-33,79,65,39,69); right.cubicTo(13,69,12,26,8,-3); right.close();
                 if ("lungs".equals(type)) { c.drawPath(left,p); c.drawPath(right,p); }
-                else if ("nose".equals(type)) { fill(c, coral); c.drawOval(-30,-18,30,48,p); fill(c,pink); c.drawCircle(-12,22,5,p); c.drawCircle(12,22,5,p); }
-                else if ("trachea".equals(type) || "esophagus".equals(type)) { fill(c,pink); c.drawRoundRect(-14,-68,14,72,13,13,p); line(c,coral,3); for(int y=-55;y<60;y+=13)c.drawLine(-12,y,12,y,p); }
+                else if ("nose".equals(type)) { fill(c, coral); oval(c, -30,-18,30,48,p); fill(c,pink); c.drawCircle(-12,22,5,p); c.drawCircle(12,22,5,p); }
+                else if ("trachea".equals(type) || "esophagus".equals(type)) { fill(c,pink); roundRect(c, -14,-68,14,72,13,13,p); line(c,coral,3); for(int y=-55;y<60;y+=13)c.drawLine(-12,y,12,y,p); }
                 if ("lungs".equals(type)) { line(c,red,4); c.drawLine(0,-15,-35,20,p); c.drawLine(0,-15,35,20,p); }
             } else if ("stomach".equals(type)) {
                 fill(c,pink);
                 path.moveTo(-13,-66); path.cubicTo(8,-68,17,-50,13,-27); path.cubicTo(8,-5,52,-2,44,35);
                 path.cubicTo(37,70,-28,75,-48,36); path.cubicTo(-63,4,-25,-9,-22,-37);
                 path.cubicTo(-20,-53,-28,-64,-13,-66); path.close(); c.drawPath(path,p);
-                line(c,coral,4); c.drawArc(-43,-23,39,56,5,145,false,p);
+                line(c,coral,4); arc(c, -43,-23,39,56,5,145,false,p);
             } else if ("smallintestine".equals(type) || "largeintestine".equals(type)) {
-                fill(c,pink); c.drawRoundRect(-58,-66,58,66,24,24,p);
+                fill(c,pink); roundRect(c, -58,-66,58,66,24,24,p);
                 line(c,coral,8);
                 if ("largeintestine".equals(type)) {
-                    c.drawRoundRect(-48,-54,48,54,20,20,p);
+                    roundRect(c, -48,-54,48,54,20,20,p);
                     line(c,red,10); c.drawLine(-36,-36,36,-36,p); c.drawLine(-36,0,36,0,p); c.drawLine(-36,36,36,36,p);
                 } else {
                     path.moveTo(-34,-38); path.cubicTo(46,-45,-46,-17,33,-8); path.cubicTo(49,8,-41,13,27,23); path.cubicTo(40,37,-24,44,-24,32);
                     c.drawPath(path,p);
                 }
             } else if ("kidneys".equals(type)) {
-                fill(c,red); c.drawOval(-75,-48,-15,48,p); c.drawOval(15,-48,75,48,p);
-                fill(c,Color.rgb(232,242,247)); c.drawOval(-39,-17,-16,17,p); c.drawOval(16,-17,39,17,p);
-                fill(c,gold); c.drawRoundRect(-8,0,0,78,4,4,p); c.drawRoundRect(2,0,10,78,4,4,p);
+                fill(c,red); oval(c, -75,-48,-15,48,p); oval(c, 15,-48,75,48,p);
+                fill(c,Color.rgb(232,242,247)); oval(c, -39,-17,-16,17,p); oval(c, 16,-17,39,17,p);
+                fill(c,gold); roundRect(c, -8,0,0,78,4,4,p); roundRect(c, 2,0,10,78,4,4,p);
             } else if ("bone".equals(type) || "skull".equals(type) || "spine".equals(type) || "ribs".equals(type) || "joint".equals(type)) {
                 fill(c,Color.rgb(242,226,190));
                 if ("skull".equals(type)) {
-                    c.drawOval(-52,-63,52,37,p); c.drawRoundRect(-30,16,30,61,12,12,p);
+                    oval(c, -52,-63,52,37,p); roundRect(c, -30,16,30,61,12,12,p);
                     fill(c,BLUE); c.drawCircle(-20,-6,9,p); c.drawCircle(20,-6,9,p);
                 } else if ("spine".equals(type)) {
-                    for(int y=-72;y<67;y+=19){ c.drawRoundRect(-19,y,19,y+14,5,5,p); }
-                    fill(c,gold); c.drawRoundRect(-6,-78,6,78,4,4,p);
+                    for(int y=-72;y<67;y+=19){ roundRect(c, -19,y,19,y+14,5,5,p); }
+                    fill(c,gold); roundRect(c, -6,-78,6,78,4,4,p);
                 } else if ("ribs".equals(type)) {
-                    fill(c,gold); c.drawRoundRect(-7,-67,7,68,5,5,p);
+                    fill(c,gold); roundRect(c, -7,-67,7,68,5,5,p);
                     line(c,Color.rgb(242,226,190),8);
-                    for(int y=-45;y<=40;y+=22){ c.drawArc(-72,y-22,0,y+20,270,180,false,p); c.drawArc(0,y-22,72,y+20,90,180,false,p); }
+                    for(int y=-45;y<=40;y+=22){ arc(c, -72,y-22,0,y+20,270,180,false,p); arc(c, 0,y-22,72,y+20,90,180,false,p); }
                 } else if ("joint".equals(type)) {
-                    c.drawRoundRect(-64,-60,-12,57,20,20,p); c.drawRoundRect(12,-57,64,60,20,20,p);
-                    fill(c,blue); c.drawRoundRect(-17,-30,17,30,10,10,p);
+                    roundRect(c, -64,-60,-12,57,20,20,p); roundRect(c, 12,-57,64,60,20,20,p);
+                    fill(c,blue); roundRect(c, -17,-30,17,30,10,10,p);
                 } else {
                     c.save(); c.rotate(-25);
-                    c.drawRoundRect(-18,-68,18,68,16,16,p); c.drawCircle(0,-63,25,p); c.drawCircle(0,63,25,p);
+                    roundRect(c, -18,-68,18,68,16,16,p); c.drawCircle(0,-63,25,p); c.drawCircle(0,63,25,p);
                     c.restore();
                 }
             } else if ("muscle".equals(type) || "smooth".equals(type) || "adrenal".equals(type) || "pituitary".equals(type) || "thyroid".equals(type) || "pancreas".equals(type)) {
@@ -562,17 +580,17 @@ public class MainActivity extends Activity {
                     path.moveTo(-67,0); path.cubicTo(-40,-53,40,-53,67,0); path.cubicTo(40,53,-40,53,-67,0); path.close(); c.drawPath(path,p);
                     line(c,red,3); for(int x=-45;x<=45;x+=15)c.drawLine(x,-27,x,27,p);
                 } else if ("smooth".equals(type)) {
-                    for(int i=0;i<5;i++){ c.save(); c.rotate(i*18-36); c.drawOval(-56,-8,56,8,p); c.restore(); }
+                    for(int i=0;i<5;i++){ c.save(); c.rotate(i*18-36); oval(c, -56,-8,56,8,p); c.restore(); }
                 } else if ("pancreas".equals(type)) {
                     path.moveTo(-72,10); path.cubicTo(-38,-30,8,-18,37,-30); path.cubicTo(63,-38,75,-9,55,8); path.cubicTo(17,38,-34,29,-72,10); path.close(); c.drawPath(path,p);
                 } else if ("thyroid".equals(type)) {
-                    c.drawOval(-56,-40,-5,40,p); c.drawOval(5,-40,56,40,p); fill(c,gold); c.drawRoundRect(-15,-12,15,12,8,8,p);
+                    oval(c, -56,-40,-5,40,p); oval(c, 5,-40,56,40,p); fill(c,gold); roundRect(c, -15,-12,15,12,8,8,p);
                 } else if ("adrenal".equals(type)) {
-                    fill(c,gold); c.drawOval(-68,-20,-8,45,p); c.drawOval(8,-20,68,45,p);
+                    fill(c,gold); oval(c, -68,-20,-8,45,p); oval(c, 8,-20,68,45,p);
                     path.moveTo(-72,-17); path.lineTo(-38,-56); path.lineTo(-4,-17); path.close(); c.drawPath(path,p);
                     path.reset(); path.moveTo(4,-17); path.lineTo(38,-56); path.lineTo(72,-17); path.close(); c.drawPath(path,p);
                 } else {
-                    fill(c,gold); c.drawOval(-29,-28,29,28,p); fill(c,blue); c.drawRoundRect(-8,12,8,58,6,6,p);
+                    fill(c,gold); oval(c, -29,-28,29,28,p); fill(c,blue); roundRect(c, -8,12,8,58,6,6,p);
                 }
             } else if ("spinal".equals(type) || "nerves".equals(type)) {
                 line(c, dark, 7);
@@ -599,32 +617,32 @@ public class MainActivity extends Activity {
                 path.moveTo(-76,-7); path.cubicTo(-58,-54,7,-61,72,-36);
                 path.cubicTo(87,-29,69,31,42,42); path.cubicTo(6,55,-54,38,-76,-7);
                 path.close(); c.drawPath(path,p);
-                fill(c, coral); c.drawRoundRect(-3,4,10,34,5,5,p);
+                fill(c, coral); roundRect(c, -3,4,10,34,5,5,p);
             } else if ("skin".equals(type) || "hair".equals(type) || "nail".equals(type)) {
-                fill(c,pale); c.drawRoundRect(-80,-38,80,48,15,15,p);
+                fill(c,pale); roundRect(c, -80,-38,80,48,15,15,p);
                 fill(c,coral); c.drawRect(-80,-38,80,-13,p);
                 fill(c,gold); c.drawRect(-80,-13,80,13,p);
                 fill(c,Color.rgb(226,190,132)); c.drawRect(-80,13,80,48,p);
                 if ("hair".equals(type)) {
-                    fill(c,dark); c.drawRoundRect(-8,-78,8,12,7,7,p); c.drawCircle(0,-68,11,p);
+                    fill(c,dark); roundRect(c, -8,-78,8,12,7,7,p); c.drawCircle(0,-68,11,p);
                 } else if ("nail".equals(type)) {
-                    fill(c,Color.rgb(250,219,202)); c.drawRoundRect(-35,-73,35,37,22,22,p);
+                    fill(c,Color.rgb(250,219,202)); roundRect(c, -35,-73,35,37,22,22,p);
                 }
             } else if ("blood".equals(type) || "vessels".equals(type)) {
                 line(c,red,15); Path vessel=new Path(); vessel.moveTo(-82,-25); vessel.cubicTo(-30,-65,10,60,80,15); c.drawPath(vessel,p);
                 line(c,blue,9); Path v2=new Path(); v2.moveTo(-80,39); v2.cubicTo(-20,3,25,-49,80,-37); c.drawPath(v2,p);
                 if ("blood".equals(type)) {
-                    fill(c,red); c.drawOval(-25,-28,25,28,p); fill(c,blue); c.drawCircle(45,20,11,p); fill(c,gold); c.drawCircle(-52,23,7,p);
+                    fill(c,red); oval(c, -25,-28,25,28,p); fill(c,blue); c.drawCircle(45,20,11,p); fill(c,gold); c.drawCircle(-52,23,7,p);
                 }
             } else if ("bladder".equals(type)) {
-                fill(c,pink); c.drawOval(-43,-36,43,54,p); fill(c,coral); c.drawRoundRect(-12,-70,12,-30,6,6,p);
-                line(c,red,4); c.drawArc(-33,-17,33,40,15,150,false,p);
+                fill(c,pink); oval(c, -43,-36,43,54,p); fill(c,coral); roundRect(c, -12,-70,12,-30,6,6,p);
+                line(c,red,4); arc(c, -33,-17,33,40,15,150,false,p);
             } else if ("diaphragm".equals(type)) {
                 fill(c,coral); path.moveTo(-83,25); path.cubicTo(-55,-46,55,-46,83,25); path.cubicTo(40,56,-40,56,-83,25); path.close(); c.drawPath(path,p);
-                line(c,red,3); c.drawArc(-70,-8,70,53,0,180,false,p);
+                line(c,red,3); arc(c, -70,-8,70,53,0,180,false,p);
             } else if ("nose".equals(type) || "mouth".equals(type)) {
-                fill(c,pink); c.drawOval(-48,-48,48,48,p);
-                if ("mouth".equals(type)) { fill(c,red); c.drawRoundRect(-38,-9,38,13,12,12,p); line(c,WHITE,3); c.drawLine(-29,0,29,0,p); }
+                fill(c,pink); oval(c, -48,-48,48,48,p);
+                if ("mouth".equals(type)) { fill(c,red); roundRect(c, -38,-9,38,13,12,12,p); line(c,WHITE,3); c.drawLine(-29,0,29,0,p); }
             } else {
                 fill(c,blue); c.drawCircle(0,0,49,p); fill(c,WHITE); c.drawCircle(0,0,24,p);
             }
