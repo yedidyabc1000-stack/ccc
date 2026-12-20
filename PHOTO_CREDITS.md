@@ -13,8 +13,8 @@
 | אף | [Nose of a male Human.jpg](https://commons.wikimedia.org/wiki/File:Nose_of_a_male_Human.jpg) | Zeta Puppis (Naos) | CC0 1.0 |
 | חלל הפה | [Detailed view of the inside of the human mouth.jpg](https://commons.wikimedia.org/wiki/File:Detailed_view_of_the_inside_of_the_human_mouth.jpg) | JonaLane | CC0 1.0 |
 | קיבה | [Stomach dissection highlighting pyloric antrum.jpg](https://commons.wikimedia.org/wiki/File:Stomach_dissection_highlighting_pyloric_antrum.jpg) | Anatomist90 | CC BY-SA 3.0 |
-| אזור הקיבה | [Stomach.jpg](https://commons.wikimedia.org/wiki/File:Stomach.jpg) | Anatomist90 | CC BY-SA 3.0 |
-| מעי | [Small intestine.jpg](https://commons.wikimedia.org/wiki/File:Small_intestine.jpg) | Anatomist90 | CC BY-SA 3.0 |
+| ושט | [Esophagus 1.jpg](https://commons.wikimedia.org/wiki/File:Esophagus_1.jpg) | Anatomist90 | CC BY-SA 3.0 |\n| אזור הקיבה | [Stomach.jpg](https://commons.wikimedia.org/wiki/File:Stomach.jpg) | Anatomist90 | CC BY-SA 3.0 |
+| מעי דק | [Small intestine.jpg](https://commons.wikimedia.org/wiki/File:Small_intestine.jpg) | Anatomist90 | CC BY-SA 3.0 |\n| מעי גס רוחבי | [Transverse colon.jpg](https://commons.wikimedia.org/wiki/File:Transverse_colon.jpg) | Anatomist90 | CC BY-SA 3.0 |
 | כבד וטחול | [Liver&milt samples.jpg](https://commons.wikimedia.org/wiki/File:Liver%26milt_samples.jpg) | Miroslav.vajdic | CC0 1.0 |
 | לבלב | [Pancreas 1.jpg](https://commons.wikimedia.org/wiki/File:Pancreas_1.jpg) | Anatomist90 | CC BY-SA 3.0 |
 | כליות | [Kidneys.jpg](https://commons.wikimedia.org/wiki/File:Kidneys.jpg) | Anatomist90 | CC BY-SA 3.0 |
