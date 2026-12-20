@@ -59,13 +59,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh release view v1.1 --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
-            gh release upload v1.1 app/build/outputs/apk/debug/app-debug.apk \
+          if gh release view v1.2 --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload v1.2 app/build/outputs/apk/debug/app-debug.apk \
               --repo "${GITHUB_REPOSITORY}" --clobber
           else
-            gh release create v1.1 app/build/outputs/apk/debug/app-debug.apk \
+            gh release create v1.2 app/build/outputs/apk/debug/app-debug.apk \
               --repo "${GITHUB_REPOSITORY}" \
               --target main \
-              --title "מדריך גוף האדם v1.1" \
+              --title "מדריך גוף האדם v1.2" \
               --notes "עדכון מדריך גוף האדם בעברית: תצלומים ממקורות פתוחים עם ייחוס, הסברים אנטומיים מורחבים ותמיכה ב-Android 4.4 ובניווט באמצעות מקשים."
           fi
