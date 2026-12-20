@@ -38,7 +38,7 @@
 חלק מהתמונות הן צילומי מודלים לימודיים או תצלומי דגימות/מיקרוסקופ; סוג התמונה מתואר באפליקציה כדי שלא תוצג תמונת מודל כאיבר מצולם.
 
 
-## תמונות חיצוניות – גרסה 1.2
+## תמונות חיצוניות – גרסה 1.3
 
 | אזור | קובץ | יוצר | רישיון |
 |---|---|---|---|
@@ -49,3 +49,25 @@
 | כפות רגליים (עם מכנסיים) | [Human feet and black trousers.jpg](https://commons.wikimedia.org/wiki/File:Human_feet_and_black_trousers.jpg) | Mn1203 | CC0 1.0 |
 
 בגרסה 1.2 התמונות של דגימות אנטומיות, דיסקציות, רקמות ואיברים פנימיים הוסרו ממסכי האיברים. התמונות החדשות הן תצלומים חיצוניים בלבד. כאשר אין תצלום חיצוני מתאים לחלק מסוים, האפליקציה מציגה את ההסבר ללא תמונה.
+
+
+## הרחבת תמונות – גרסה 1.3
+
+בגרסה זו לכל אחד מנושאי הגוף מוגדרת תמונה חיצונית מתאימה. במסכים שעוסקים באיברים פנימיים מוצגת דמות לבושה בלבד כדי להמחיש את אזור הגוף שבו נמצא האיבר; התמונה אינה מתיימרת להציג את האיבר עצמו.
+
+| אזור | קובץ | יוצר/צלם | רישיון |
+|---|---|---|---|
+| עיניים | [Human eye close up.jpg](https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg) | Qirille | CC BY-SA 4.0 |
+| אוזן חיצונית | [Front view of the human ear.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_the_human_ear.jpg) | Jeremyida002 | CC BY-SA 4.0 |
+| אף חיצוני | [Nose of a male Human.jpg](https://commons.wikimedia.org/wiki/File:Nose_of_a_male_Human.jpg) | Zeta Puppis (Naos) | CC0 1.0 |
+| פה ושפתיים | [Close up man lips.jpg](https://commons.wikimedia.org/wiki/File:Close_up_man_lips.jpg) | Kajoovi | CC BY-SA 4.0 |
+| אזור הגוף הקדמי (דמות לבושה) | [Clothed human male front.jpg](https://commons.wikimedia.org/wiki/File:Clothed_human_male_front.jpg) | Jhenderson777 | CC BY-SA 4.0 |
+| אזור הגב (דמות לבושה) | [Clothed human male back.jpg](https://commons.wikimedia.org/wiki/File:Clothed_human_male_back.jpg) | Jhenderson777 | CC BY-SA 4.0 |
+| זרוע | [Arm.jpg](https://commons.wikimedia.org/wiki/File:Arm.jpg) | Batavier2.0 | CC0 1.0 |
+| אצבעות | [Human fingers both sides 2.jpg](https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg) | Sciencia58 | CC BY-SA 4.0 |
+| שוקיים | [Male legs 01.jpg](https://commons.wikimedia.org/wiki/File:Male_legs_01.jpg) | Oxfordian Kissuth | CC BY-SA 3.0 |
+| מרקם העור | [Human Skin.jpg](https://commons.wikimedia.org/wiki/File:Human_Skin.jpg) | Bot1036 | CC0 1.0 |
+| שיער | [Blond hair close up.jpg](https://commons.wikimedia.org/wiki/File:Blond_hair_close_up.jpg) | B137 | CC0 1.0 |
+| ציפורן | [Human Nails.jpg](https://commons.wikimedia.org/wiki/File:Human_Nails.jpg) | Nayan j Nath | CC0 1.0 |
+
+התמונות הקודמות של פנים, כפות ידיים, זרוע וכפות רגליים נשארו במאגר. כל קרדיט באפליקציה פותח את דף הקובץ המקורי והרישיון.
