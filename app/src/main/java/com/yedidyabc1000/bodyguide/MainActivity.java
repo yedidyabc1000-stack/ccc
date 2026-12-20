@@ -369,7 +369,7 @@ public class MainActivity extends Activity {
         image.setScaleType(ImageView.ScaleType.FIT_CENTER);
         image.setBackgroundColor(Color.rgb(235, 241, 245));
         image.setContentDescription("תצלום אנטומי הקשור ל" + o.name);
-        card.addView(image, new LinearLayout.LayoutParams(-1, dp(205)));
+        if (photo != null) card.addView(image, new LinearLayout.LayoutParams(-1, dp(205)));
 
         final TextView status = makeText("טוען תצלום... בחיבור הראשון נדרשת גישה לאינטרנט.", 12, MUTED, false);
         status.setPadding(0, dp(7), 0, dp(5));
@@ -388,6 +388,8 @@ public class MainActivity extends Activity {
                 }
             });
             credit.setFocusable(true);
+            credit.setBackground(buttonBackground());
+            credit.setPadding(dp(7), dp(6), dp(7), dp(6));
             card.addView(credit);
 
             final File folder = new File(getCacheDir(), "commons_photos");
