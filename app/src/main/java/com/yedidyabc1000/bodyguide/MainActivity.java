@@ -282,7 +282,7 @@ public class MainActivity extends Activity {
                     "https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg",
                     "תצלום תקריב חיצוני של העין.");
         if ("ears".equals(art))
-            return new PhotoInfo("Front view of the human ear.jpg", "Hatuso1992", "CC BY-SA 4.0",
+            return new PhotoInfo("Front view of the human ear.jpg", "Jeremyida002", "CC BY-SA 4.0",
                     "https://commons.wikimedia.org/wiki/File:Front_view_of_the_human_ear.jpg",
                     "תצלום חיצוני של האוזן הנראית מבחוץ.");
         if ("nose".equals(art))
@@ -409,7 +409,7 @@ public class MainActivity extends Activity {
                     connection.setConnectTimeout(15000);
                     connection.setReadTimeout(20000);
                     connection.setInstanceFollowRedirects(true);
-                    connection.setRequestProperty("User-Agent", "BodyGuideAndroid/1.1 (educational app)");
+                    connection.setRequestProperty("User-Agent", "BodyGuideAndroid/1.3 (educational app)");
                     connection.connect();
                     int code = connection.getResponseCode();
                     if (code < 200 || code >= 300) throw new Exception("HTTP " + code);
