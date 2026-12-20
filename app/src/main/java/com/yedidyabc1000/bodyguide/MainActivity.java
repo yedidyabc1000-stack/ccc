@@ -216,7 +216,7 @@ public class MainActivity extends Activity {
     private void renderHome() {
         addTextCard("לומדים להכיר את הגוף", "בחר מערכת בגוף האדם, המשך אל האיברים שבה, וקרא הסבר פשוט על התפקיד של כל איבר.");
         addTextCard("איך משתמשים?", "השתמש במקשי החצים או במקשים 2 ו־8 כדי לעבור בין האפשרויות. לחץ 5 או Enter כדי לפתוח אפשרות. מקש החזרה מחזיר שלב אחד לאחור.");
-        addTextCard("על התוכן", "המדריך מציג מערכות ואיברים כלליים המשותפים לבני אדם. ההסברים מלווים בתצלומים אנטומיים ממקורות בעלי רישיון פתוח.");
+        addTextCard("על התמונות והתוכן", "המדריך מציג מערכות ואיברים כלליים המשותפים לבני אדם. התצלומים מגיעים ממקורות בעלי רישיון פתוח. בטעינה הראשונה נדרש חיבור לאינטרנט; לאחר מכן התמונות נשמרות במטמון. חלק מהתצלומים הם דגימות אנטומיות וחלקם מודלים לימודיים, והדבר מצוין ליד כל תמונה.");
         for (int i = 0; i < systems.size(); i++) {
             final int index = i;
             SystemInfo s = systems.get(i);
@@ -261,7 +261,7 @@ public class MainActivity extends Activity {
         }
         String imageUrl() {
             return "https://commons.wikimedia.org/wiki/Special:FilePath/" +
-                    Uri.encode(fileName.replace(" ", "_"));
+                    Uri.encode(fileName.replace(" ", "_")) + "?width=960";
         }
         String credit() {
             return "צילום: " + author + "  •  " + license + "\n" + note +
