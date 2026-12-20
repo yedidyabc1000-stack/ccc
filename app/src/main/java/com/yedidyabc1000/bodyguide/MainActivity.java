@@ -278,10 +278,14 @@ public class MainActivity extends Activity {
             return new PhotoInfo("Human brain and spinal cord.jpg", "Z22", "CC BY-SA 4.0",
                     "https://commons.wikimedia.org/wiki/File:Human_brain_and_spinal_cord.jpg",
                     "תצלום דגימה אנטומית של המוח וחוט השדרה.");
-        if ("heart".equals(art) || "vessels".equals(art))
+        if ("heart".equals(art))
             return new PhotoInfo("Heart dissection.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Heart_dissection.jpg",
-                    "תצלום של לב בדיסקציה אנטומית; כלי דם סמוכים נראים באזור.");
+                    "תצלום של לב בדיסקציה אנטומית.");
+        if ("vessels".equals(art))
+            return new PhotoInfo("Circle of Willis 5.jpg", "Anatomist90", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Circle_of_Willis_5.jpg",
+                    "תצלום הכנה אנטומית של מעגל העורקים בבסיס המוח, כדוגמה לרשת כלי דם.");
         if ("blood".equals(art))
             return new PhotoInfo("Human Blood Smear.png", "DocImages", "CC0 1.0",
                     "https://commons.wikimedia.org/wiki/File:Human_Blood_Smear.png",
@@ -348,9 +352,9 @@ public class MainActivity extends Activity {
                     "https://commons.wikimedia.org/wiki/File:The_Human_Skin_Model.jpg",
                     "תצלום של מודל לימודי של שכבות העור.");
         if ("pituitary".equals(art))
-            return new PhotoInfo("Human Brain.jpg", "Suseno", "נחלת הכלל (Public Domain)",
-                    "https://commons.wikimedia.org/wiki/File:Human_Brain.jpg",
-                    "תצלום מוח אנושי; בלוטת יותרת המוח עצמה אינה נראית בתצלום זה.");
+            return new PhotoInfo("Hypophyseal gland.jpg", "Anatomist90", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Hypophyseal_gland.jpg",
+                    "תצלום הכנה אנטומית המציג את בסיס המוח ואת תחתית בלוטת יותרת המוח.");
         if ("thyroid".equals(art))
             return new PhotoInfo("Thyroid gland.jpg", "Anatomist90", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Thyroid_gland.jpg",
@@ -491,7 +495,7 @@ public class MainActivity extends Activity {
         if ("skin".equals(art)) return "העור כולל שכבה חיצונית הנקראת אפידרמיס, שכבת דרמיס עמוקה יותר ורקמה תת־עורית. בדרמיס מצויים כלי דם, קצות עצבים, בלוטות זיעה וזקיקי שיער. יחד השכבות יוצרות מחסום הגנה ומסייעות בוויסות חום ובתחושה.";
         if ("hair".equals(art)) return "השערה צומחת מתוך זקיק הנמצא בעור. החלק הגלוי בנוי בעיקר מקרטין, ובבסיס הזקיק נמצא אזור הצמיחה. זקיקי השיער קשורים גם לבלוטות חלב ולשרירים זעירים.";
         if ("nail".equals(art)) return "הציפורן היא לוחית קשה ושקופה יחסית העשויה קרטין. היא נוצרת באזור המכונה מטריקס, מתקדמת מעל מיטת הציפורן ומגנה על קצה האצבע. צורתה ומבנה שכבותיה מאפשרים לה לתמוך בפעולות עדינות.";
-        if ("pituitary".equals(art)) return "בלוטת יותרת המוח היא בלוטה קטנה בבסיס המוח, המחוברת לאזור ההיפותלמוס. היא כוללת אונה קדמית ואונה אחורית, וכל אחת מהן קשורה להפרשת הורמונים שונים. התמונה כאן מציגה את המוח כולו ולא תקריב של הבלוטה.";
+        if ("pituitary".equals(art)) return "בלוטת יותרת המוח היא בלוטה קטנה בבסיס המוח, המחוברת לאזור ההיפותלמוס. היא כוללת אונה קדמית ואונה אחורית, וכל אחת מהן קשורה להפרשת הורמונים שונים. היא נמצאת בתוך מבנה גרמי קטן בבסיס הגולגולת ומחוברת למוח באמצעות גבעול דק.";
         if ("thyroid".equals(art)) return "בלוטת התריס נמצאת בחלק הקדמי של הצוואר, מתחת לגרון, ושתי אונותיה מחוברות ברצועת רקמה מרכזית. היא מייצרת הורמונים המשפיעים על קצב חילוף החומרים, הפקת חום ושימוש באנרגיה.";
         if ("adrenal".equals(art)) return "בלוטות יותרת הכליה נמצאות מעל כל אחת מהכליות. כל בלוטה כוללת קליפה חיצונית וליבה פנימית, והן מפרישות הורמונים המשתתפים בוויסות חילוף החומרים, מאזן המלחים ותגובות הגוף למצבי מאמץ.";
         return "האיבר הוא חלק ממערכת הפועלת בשיתוף עם מערכות נוספות. מבנהו ותפקידיו מותאמים לפעילות הכוללת של הגוף.";
