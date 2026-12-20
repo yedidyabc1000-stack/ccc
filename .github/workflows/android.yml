@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-22.04
@@ -51,3 +54,18 @@ jobs:
           name: body-guide-android-4.4
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      - name: Publish APK to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v1.0 --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload v1.0 app/build/outputs/apk/debug/app-debug.apk \
+              --repo "${GITHUB_REPOSITORY}" --clobber
+          else
+            gh release create v1.0 app/build/outputs/apk/debug/app-debug.apk \
+              --repo "${GITHUB_REPOSITORY}" \
+              --target main \
+              --title "מדריך גוף האדם v1.0" \
+              --notes "גרסה ראשונה של מדריך גוף האדם בעברית, מותאמת ל-Android 4.4 ולניווט באמצעות מקשים."
+          fi
