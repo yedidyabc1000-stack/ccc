@@ -58,7 +58,7 @@
 | אזור | קובץ | יוצר/צלם | רישיון |
 |---|---|---|---|
 | עיניים | [Human eye close up.jpg](https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg) | Qirille | CC BY-SA 4.0 |
-| אוזן חיצונית | [Front view of the human ear.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_the_human_ear.jpg) | Jeremyida002 | CC BY-SA 4.0 |
+| אוזן חיצונית | [Closeup of a human ear.jpg](https://commons.wikimedia.org/wiki/File:Closeup_of_a_human_ear.jpg) | אנדר-ויק | נחלת הכלל |
 | אף חיצוני | [Nose of a male Human.jpg](https://commons.wikimedia.org/wiki/File:Nose_of_a_male_Human.jpg) | Zeta Puppis (Naos) | CC0 1.0 |
 | פה ושפתיים | [Close up man lips.jpg](https://commons.wikimedia.org/wiki/File:Close_up_man_lips.jpg) | Kajoovi | CC BY-SA 4.0 |
 | אזור הגוף הקדמי (דמות לבושה) | [Clothed human male front.jpg](https://commons.wikimedia.org/wiki/File:Clothed_human_male_front.jpg) | Jhenderson777 | CC BY-SA 4.0 |
