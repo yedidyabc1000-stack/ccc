@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Holo.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#168B80</item>
+        <item name="android:statusBarColor">#123B59</item>
+        <item name="android:navigationBarColor">#123B59</item>
+        <item name="android:windowBackground">#F3F7FA</item>
+    </style>
+</resources>
