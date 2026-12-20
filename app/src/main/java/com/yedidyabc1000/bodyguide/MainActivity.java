@@ -216,7 +216,7 @@ public class MainActivity extends Activity {
     private void renderHome() {
         addTextCard("לומדים להכיר את הגוף", "בחר מערכת בגוף האדם, המשך אל האיברים שבה, וקרא הסבר פשוט על התפקיד של כל איבר.");
         addTextCard("איך משתמשים?", "השתמש במקשי החצים או במקשים 2 ו־8 כדי לעבור בין האפשרויות. לחץ 5 או Enter כדי לפתוח אפשרות. מקש החזרה מחזיר שלב אחד לאחור.");
-        addTextCard("על התמונות והתוכן", "המדריך מציג מערכות ואיברים כלליים המשותפים לבני אדם. התצלומים מגיעים ממקורות בעלי רישיון פתוח. בטעינה הראשונה נדרש חיבור לאינטרנט; לאחר מכן התמונות נשמרות במטמון. חלק מהתצלומים הם דגימות אנטומיות וחלקם מודלים לימודיים, והדבר מצוין ליד כל תמונה.");
+        addTextCard("על התמונות והתוכן", "המדריך שם דגש על חלקי הגוף החיצוניים. התמונות הן תצלומים חיצוניים או דמויות לבושות שמסייעות לזהות את אזור הגוף בלבד; אין תמונות של איברים פנימיים, חתכים או דגימות. התמונות מגיעות ממקורות פתוחים ונשמרות במטמון לאחר הטעינה הראשונה.");
         for (int i = 0; i < systems.size(); i++) {
             final int index = i;
             SystemInfo s = systems.get(i);
@@ -242,7 +242,7 @@ public class MainActivity extends Activity {
     }
 
     private void renderOrgan(OrganInfo o) {
-        addTextCard(o.name, "תצלום אנטומי ומידע מורחב");
+        addTextCard(o.name, "תצלום חיצוני של האזור ומידע מורחב");
         addPhotoCard(o);
         addTextCard("מהו תפקידו?", o.role);
         addTextCard("איך הוא פועל?", o.process);
@@ -270,31 +270,77 @@ public class MainActivity extends Activity {
     }
 
     private PhotoInfo photoFor(String art) {
-        // Use only ordinary external photographs in the introductory body section.
-        // Internal-organ specimens and dissection photographs are deliberately omitted.
-        if ("head".equals(art) || "face".equals(art) || "eyes".equals(art) ||
-                "ears".equals(art) || "nose".equals(art))
+        // All app images are external views or clothed figures showing the body's location.
+        // No internal-organ specimens, dissections, or cross-sections are displayed.
+        if ("head".equals(art) || "face".equals(art) || "brain".equals(art) ||
+                "skull".equals(art) || "pituitary".equals(art))
             return new PhotoInfo("Human faces.jpg", "Autisticeditor 20", "CC BY-SA 4.0",
                     "https://commons.wikimedia.org/wiki/File:Human_faces.jpg",
-                    "תצלום חיצוני של פנים אנושיות; אינו מציג מבנים פנימיים.");
-        if ("hand".equals(art) || "fingers".equals(art))
+                    "תצלום חיצוני של הראש והפנים; אינו מציג מבנים פנימיים.");
+        if ("eyes".equals(art))
+            return new PhotoInfo("Human eye close up.jpg", "Qirille", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_eye_close_up.jpg",
+                    "תצלום תקריב חיצוני של העין.");
+        if ("ears".equals(art))
+            return new PhotoInfo("Front view of the human ear.jpg", "Hatuso1992", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Front_view_of_the_human_ear.jpg",
+                    "תצלום חיצוני של האוזן הנראית מבחוץ.");
+        if ("nose".equals(art))
+            return new PhotoInfo("Nose of a male Human.jpg", "Zeta Puppis (Naos)", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Nose_of_a_male_Human.jpg",
+                    "תצלום חיצוני של האף.");
+        if ("mouth".equals(art))
+            return new PhotoInfo("Close up man lips.jpg", "Kajoovi", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Close_up_man_lips.jpg",
+                    "תצלום חיצוני של השפתיים והפה הסגור.");
+        if ("neck".equals(art) || "shoulder".equals(art) || "chest".equals(art) ||
+                "abdomen".equals(art) || "hip".equals(art) || "heart".equals(art) ||
+                "vessels".equals(art) || "blood".equals(art) || "trachea".equals(art) ||
+                "lungs".equals(art) || "diaphragm".equals(art) || "esophagus".equals(art) ||
+                "stomach".equals(art) || "smallintestine".equals(art) ||
+                "largeintestine".equals(art) || "liver".equals(art) ||
+                "pancreas".equals(art) || "kidneys".equals(art) || "bladder".equals(art) ||
+                "ribs".equals(art) || "thyroid".equals(art) || "adrenal".equals(art))
+            return new PhotoInfo("Clothed human male front.jpg", "Jhenderson777", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Clothed_human_male_front.jpg",
+                    "דמות לבושה המדגימה מבחוץ את אזור הגוף בלבד; אין זו תמונה של איבר פנימי.");
+        if ("back".equals(art) || "spinal".equals(art) || "spine".equals(art))
+            return new PhotoInfo("Clothed human male back.jpg", "Jhenderson777", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Clothed_human_male_back.jpg",
+                    "דמות לבושה במבט מאחור, להמחשת אזור הגב בלבד.");
+        if ("arm".equals(art) || "nerves".equals(art) || "muscle".equals(art) ||
+                "smooth".equals(art) || "joint".equals(art) || "bone".equals(art))
+            return new PhotoInfo("Arm.jpg", "Batavier2.0", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Arm.jpg",
+                    "תצלום חיצוני של זרוע אנושית; אינו מציג שרירים או עצמות מבפנים.");
+        if ("hand".equals(art))
             return new PhotoInfo("Human-Hands-Back-Front.jpg", "Evan-Amos", "CC BY-SA 3.0",
                     "https://commons.wikimedia.org/wiki/File:Human-Hands-Back-Front.jpg",
                     "תצלום חיצוני של כף יד משני צדדיה.");
-        if ("arm".equals(art) || "shoulder".equals(art))
-            return new PhotoInfo("Arm.jpg", "Batavier2.0", "CC0 1.0",
-                    "https://commons.wikimedia.org/wiki/File:Arm.jpg",
-                    "תצלום חיצוני של זרוע אנושית.");
-        if ("foot".equals(art) || "leg".equals(art))
+        if ("fingers".equals(art))
+            return new PhotoInfo("Human fingers both sides 2.jpg", "Sciencia58", "CC BY-SA 4.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg",
+                    "תצלום חיצוני של האצבעות משני צדדיהן.");
+        if ("leg".equals(art))
+            return new PhotoInfo("Male legs 01.jpg", "Oxfordian Kissuth", "CC BY-SA 3.0",
+                    "https://commons.wikimedia.org/wiki/File:Male_legs_01.jpg",
+                    "תצלום חיצוני של השוקיים.");
+        if ("foot".equals(art))
             return new PhotoInfo("Human feet and black trousers.jpg", "Mn1203", "CC0 1.0",
                     "https://commons.wikimedia.org/wiki/File:Human_feet_and_black_trousers.jpg",
-                    "תצלום חיצוני של כפות רגליים עם מכנסיים; ללא הצגת מבנים פנימיים.");
-        if ("back".equals(art))
-            return new PhotoInfo("A man, viewed from the back, who is holding his arms out in Wellcome V0029433.jpg",
-                    "Wellcome Collection", "CC BY 4.0",
-                    "https://commons.wikimedia.org/wiki/File:A_man,_viewed_from_the_back,_who_is_holding_his_arms_out_in_Wellcome_V0029433.jpg",
-                    "תצלום היסטורי חיצוני של הגב והכתפיים.");
-        // No image is shown when a suitable, non-graphic external photograph is not available.
+                    "תצלום חיצוני של כפות הרגליים לצד מכנסיים.");
+        if ("skin".equals(art))
+            return new PhotoInfo("Human Skin.jpg", "Bot1036", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_Skin.jpg",
+                    "תצלום תקריב של מרקם העור החיצוני.");
+        if ("hair".equals(art))
+            return new PhotoInfo("Blond hair close up.jpg", "B137", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Blond_hair_close_up.jpg",
+                    "תצלום תקריב של קווצת שיער.");
+        if ("nail".equals(art))
+            return new PhotoInfo("Human Nails.jpg", "Nayan j Nath", "CC0 1.0",
+                    "https://commons.wikimedia.org/wiki/File:Human_Nails.jpg",
+                    "תצלום חיצוני של ציפורן בכף היד.");
         return null;
     }
 
