@@ -59,13 +59,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if gh release view v1.2 --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
-            gh release upload v1.2 app/build/outputs/apk/debug/app-debug.apk \
+          if gh release view v1.3 --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload v1.3 app/build/outputs/apk/debug/app-debug.apk \
               --repo "${GITHUB_REPOSITORY}" --clobber
           else
-            gh release create v1.2 app/build/outputs/apk/debug/app-debug.apk \
+            gh release create v1.3 app/build/outputs/apk/debug/app-debug.apk \
               --repo "${GITHUB_REPOSITORY}" \
               --target main \
-              --title "מדריך גוף האדם v1.2" \
-              --notes "עדכון מדריך גוף האדם בעברית: תצלומים ממקורות פתוחים עם ייחוס, הסברים אנטומיים מורחבים ותמיכה ב-Android 4.4 ובניווט באמצעות מקשים."
+              --title "מדריך גוף האדם v1.3" \
+              --notes "גרסה 1.3 מרחיבה את התמונות החיצוניות לכל חלקי הגוף ומציגה באזורים של איברים פנימיים דמות לבושה בלבד להמחשת המיקום. אין תמונות של חתכים, דגימות או איברים פנימיים. מותאם ל-Android 4.4 ולניווט במקשים."
           fi
